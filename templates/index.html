@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ Chatbot | CodeAlpha</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="chat-app">
+    <header class="chat-header">
+        <div class="avatar">🤖</div>
+        <div>
+            <h1>CodeAlpha FAQ Bot</h1>
+            <p class="status">● Online — ask me about the internship</p>
+        </div>
+    </header>
+
+    <div id="chatWindow" class="chat-window">
+        <div class="message bot">
+            <div class="bubble">
+                Hi there! 👋 I'm the CodeAlpha FAQ assistant. Ask me anything about the internship —
+                tasks, certificates, submissions, GitHub, LinkedIn, or contact info.
+            </div>
+        </div>
+    </div>
+
+    <div class="quick-replies" id="quickReplies">
+        <button class="chip">How many tasks do I need to complete?</button>
+        <button class="chip">Is the internship paid?</button>
+        <button class="chip">How do I submit my task?</button>
+        <button class="chip">Will I get a certificate?</button>
+    </div>
+
+    <form id="chatForm" class="chat-input-bar">
+        <input type="text" id="userInput" placeholder="Type your question..." autocomplete="off" maxlength="300">
+        <button type="submit" id="sendBtn">➤</button>
+    </form>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
